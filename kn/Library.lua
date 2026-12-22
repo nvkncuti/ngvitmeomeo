@@ -6,7 +6,7 @@ local CoreGui: CoreGui = game:GetService("CoreGui")
 local HttpService: HttpService = game:GetService("HttpService")
 
 local WSecretSettings = {
-    Logo = "rbxassetid://106373758667998",
+    Logo = "rbxassetid://84893952275263",
     Glow = "rbxassetid://127417757716538",
     Topo = "rbxassetid://100191375156648",
     DevicePath = "WSecret/Device.json",
